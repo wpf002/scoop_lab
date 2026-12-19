@@ -1,0 +1,18 @@
+# SwiftFormat config — run `swiftformat .` from repo root.
+# Install: brew install swiftformat
+
+--swiftversion 5.10
+--indent 4
+--maxwidth 100
+--wraparguments before-first
+--wrapparameters before-first
+--wrapcollections before-first
+--commas inline
+--trimwhitespace always
+--allman false
+--header strip
+--self remove
+--importgrouping testable-bottom
+--stripunusedargs closure-only
+
+--exclude .build,build,DerivedData,Pods,tools
